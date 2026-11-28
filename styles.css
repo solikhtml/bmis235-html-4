@@ -87,3 +87,15 @@ footer {
     max-width: 600px;
 }
 .blk-contact a { color: #2b5d8c; font-weight: bold; }   /* your brand color */
+
+/* FAQ */
+.blk-faq { max-width: 600px; margin: 30px auto; }
+.blk-faq details {
+    border: 2px solid #dddddd;
+    border-radius: 10px;
+    padding: 12px 16px;
+    margin-bottom: 10px;
+    background-color: white;
+}
+.blk-faq summary { font-weight: bold; cursor: pointer; }
+.blk-faq p { margin: 10px 0 0 0; }
