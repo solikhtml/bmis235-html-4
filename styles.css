@@ -8,9 +8,6 @@
    Use the same font and colors you picked for your Excel menu images,
    so the menu and the pages look like one brand.
    ===================================================================== */
-<p style="margin-left: 200px;">This paragraph is pushed 30px to the right.</p>
-
-
 
 body {
     font-family: Georgia, "Times New Roman", serif;
@@ -114,3 +111,5 @@ footer {
 }
 .blk-faq summary { font-weight: bold; cursor: pointer; }
 .blk-faq p { margin: 10px 0 0 0; }
+
+<p style="margin-left: 200px;">This paragraph is pushed 30px to the right.</p>
