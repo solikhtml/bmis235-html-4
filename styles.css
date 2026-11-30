@@ -57,7 +57,7 @@ h3 {
 }
 
 p {
-    max-width: 600px;
+    max-width: 1000px;
     margin: 20px auto;
     font-size: 18px;
     line-height: 1.5;
@@ -96,12 +96,12 @@ footer {
     border-radius: 12px;
     padding: 30px 20px;
     margin: 30px auto;
-    max-width: 600px;
+    max-width: 1000px;
 }
 .blk-contact a { color: #2b5d8c; font-weight: bold; }   /* your brand color */
 
 /* FAQ */
-.blk-faq { max-width: 600px; margin: 30px auto; }
+.blk-faq { max-width: 1000px; margin: 30px auto; }
 .blk-faq details {
     border: 2px solid #3E342A;
     border-radius: 10px;
